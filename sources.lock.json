@@ -34,14 +34,14 @@
             ]
         },
         "systemd-boot-debian-bin": {
-            "debian_version": "263~rc1-2",
-            "pkgver": "263.rc1.deb2",
+            "debian_version": "263~rc2-1",
+            "pkgver": "263.rc2.deb1",
             "sources": [
                 {
                     "name": "systemd-boot-efi-amd64-signed",
-                    "version": "263~rc1-2",
-                    "filename": "pool/main/s/systemd-boot-efi-amd64-signed/systemd-boot-efi-amd64-signed_263~rc1-2_amd64.deb",
-                    "sha256": "4baae1083eefa490e06d759a1cf7c3a9a2cd97ea7e7bff18404899501714a180"
+                    "version": "263~rc2-1",
+                    "filename": "pool/main/s/systemd-boot-efi-amd64-signed/systemd-boot-efi-amd64-signed_263~rc2-1_amd64.deb",
+                    "sha256": "f293636a9fe4ffd8747e8e7e2ad0de26ef5a1558b393c7ccdd034c22db97cebd"
                 }
             ]
         },
