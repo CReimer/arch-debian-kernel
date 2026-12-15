@@ -1,35 +1,35 @@
 {
     "suite": "sid",
     "architecture": "amd64",
-    "kernel_abi": "7.3.8+deb14-amd64",
+    "kernel_abi": "7.3.9+deb14-amd64",
     "packages": {
         "linux-debian-bin": {
-            "debian_version": "7.3.8-1",
-            "pkgver": "7.3.8.deb1",
+            "debian_version": "7.3.9-1",
+            "pkgver": "7.3.9.deb1",
             "sources": [
                 {
-                    "name": "linux-image-7.3.8+deb14-amd64",
-                    "version": "7.3.8-1",
-                    "filename": "pool/main/l/linux-signed-amd64/linux-image-7.3.8+deb14-amd64_7.3.8-1_amd64.deb",
-                    "sha256": "96099f724949a8e1e2525ba891aa5873d659073dce2762374609a316f8927696"
+                    "name": "linux-image-7.3.9+deb14-amd64",
+                    "version": "7.3.9-1",
+                    "filename": "pool/main/l/linux-signed-amd64/linux-image-7.3.9+deb14-amd64_7.3.9-1_amd64.deb",
+                    "sha256": "d3f0f796578d2c152ded979e973d68da98296db9edc308bf039d8a1ca3c1c053"
                 },
                 {
-                    "name": "linux-base-7.3.8+deb14-amd64",
-                    "version": "7.3.8-1",
-                    "filename": "pool/main/l/linux/linux-base-7.3.8+deb14-amd64_7.3.8-1_amd64.deb",
-                    "sha256": "b777f9d5315ebafc7732d17542e5d5c19b72ebea77281503fd6174af921e0ebb"
+                    "name": "linux-base-7.3.9+deb14-amd64",
+                    "version": "7.3.9-1",
+                    "filename": "pool/main/l/linux/linux-base-7.3.9+deb14-amd64_7.3.9-1_amd64.deb",
+                    "sha256": "e13c86aa859691f7e00c5533df6332d81ce1b491256fc57ea118c85eae45b167"
                 },
                 {
-                    "name": "linux-binary-7.3.8+deb14-amd64",
-                    "version": "7.3.8-1",
-                    "filename": "pool/main/l/linux-signed-amd64/linux-binary-7.3.8+deb14-amd64_7.3.8-1_amd64.deb",
-                    "sha256": "e90676b946c8814e6e5a6df1e43cce40e6e0c83f581c060e03a87462b4f32b81"
+                    "name": "linux-binary-7.3.9+deb14-amd64",
+                    "version": "7.3.9-1",
+                    "filename": "pool/main/l/linux-signed-amd64/linux-binary-7.3.9+deb14-amd64_7.3.9-1_amd64.deb",
+                    "sha256": "6ef23aab6950104bf319dc4492cfe6083767260ebbe2501f3c5a20c4af523633"
                 },
                 {
-                    "name": "linux-modules-7.3.8+deb14-amd64",
-                    "version": "7.3.8-1",
-                    "filename": "pool/main/l/linux/linux-modules-7.3.8+deb14-amd64_7.3.8-1_amd64.deb",
-                    "sha256": "9fea83de395f37510770b12493bf53a4f39bbcdc104556840d05bc7d6f3852a8"
+                    "name": "linux-modules-7.3.9+deb14-amd64",
+                    "version": "7.3.9-1",
+                    "filename": "pool/main/l/linux/linux-modules-7.3.9+deb14-amd64_7.3.9-1_amd64.deb",
+                    "sha256": "d5abfb058db03d726167962207c9d61757fd361e36a4ccd1f0d8cb86b1486102"
                 }
             ]
         },
